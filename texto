@@ -1,0 +1,32 @@
+vantagens e desvantagens do uso 
+
+
+PILHA 
+
+Vantagens:
+1. Simplicidade conceitual e de implementação.
+2. Operações de empilhar e desempilhar são O(1) (tempo constante).
+3. Uso de memória mínimo quando implementada com array estático.
+4. Adequada para problemas que exigem reversão ou comparação com ordem inversa (ex.: palíndromos, avaliação de expressões, backtracking).
+
+
+Desvantagens:
+1. Acesso restrito ao topo – não é possível acessar elementos no meio ou no fundo sem desempilhar todos os anteriores.
+2. Tamanho fixo na implementação com array estático (limitação de capacidade). Para aplicações que exigem crescimento dinâmico, seria necessário uma lista encadeada, aumentando a complexidade.
+3. Em problemas que não exigem LIFO, o uso de pilha pode ser ineficiente ou forçado.
+4. Operação de desempilhar em array estático não libera memória fisicamente (apenas move o índice), podendo levar a fragmentação lógica se não for bem gerenciada.
+
+
+FILA (aplicação: simulação de impressão)
+
+Vantagens:
+1. Mantém a ordem natural de chegada (FIFO), sendo a estrutura mais adequada para filas de espera, atendimento, buffers de I/O, etc.
+2. Operações de enfileirar e desenfileirar são O(1) no caso de implementação circular com array.
+3. Implementação circular otimiza o uso do array, evitando deslocamentos de elementos.
+4. Transparente para o usuário: a fila abstrai a lógica de gerenciamento de índices.
+
+Desvantagens:
+1. Tamanho fixo – o número máximo de elementos é definido em tempo de compilação. Para muitas aplicações reais, é necessário redimensionamento dinâmico, o que complica a implementação.
+2. Acesso aleatório não é permitido – para acessar o terceiro elemento, é necessário desenfileirar os dois primeiros.
+3. Em ambientes com alta variação de demanda, o tamanho fixo pode gerar desperdício ou perda de dados.
+4. A implementação circular requer controle cuidadoso dos índices (início e fim) para evitar erros de lógica.
